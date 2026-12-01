@@ -63,8 +63,14 @@ Up to **80% of stroke survivors** experience upper-limb and hand motor impairmen
 
 ---
 
-## Research Deliverables
+## Research Deliverables & Recognition
 
+<p align="center">
+  <img src="assets/jopicf_2026_poster_presentation.jpg" alt="Presenting the Soft Robotic Glove Scientific Poster at JOPICF 2026" width="46%" />
+</p>
+
+- **Scientific Poster Presentation — 2.5 JOPICF 2026** *(RIdeC & AEPIF, Lima, Sept 28–29, 2026 · Poster #1788455)*: [`docs/jopicf_2026_poster_certificate.pdf`](docs/jopicf_2026_poster_certificate.pdf) *(Verifiable on [Even3](https://www.even3.com.br/documentos) — Code `20085679.04511573.8311277.8.00856790451157383112778`)*
+- **Outstanding Participation — UTEC ELMT 2026-1 Projects Fair** *(July 2026)*: [`docs/utec_elmt_2026_1_certificate.pdf`](docs/utec_elmt_2026_1_certificate.pdf)
 - [`docs/jopicf_2026_research_poster.pptx`](docs/jopicf_2026_research_poster.pptx) — Scientific poster presented at UTEC / JOPICF 2026 (*Poster #1788455*).
 - [`docs/jopicf_2026_pitch_deck.pptx`](docs/jopicf_2026_pitch_deck.pptx) — Pitch deck summarizing clinical motivation, experimental milestones, and the EEG–BCI neuroplasticity loop.
 
