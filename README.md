@@ -1,8 +1,8 @@
 # Open-Architecture Soft Robotic Glove for Post-Stroke Rehabilitation
 
 [![Research](https://img.shields.io/badge/RIC%20UTEC-B2R%20Research%20Group-0F766E?style=flat-square)](#research-context)
-[![Event](https://img.shields.io/badge/JOPICF%202026-Poster%20%231788455-6D28D9?style=flat-square)](#research-deliverables)
-[![Platform](https://img.shields.io/badge/Hardware-Arduino%20%7C%2010--Ch%20Solenoid%20Valves-00979D?style=flat-square&logo=arduino&logoColor=white)](#open-electronic--pneumatic-architecture)
+[![Event](https://img.shields.io/badge/JOPICF%202026-Poster%20%231788455-6D28D9?style=flat-square)](#research-deliverables--recognition)
+[![Platform](https://img.shields.io/badge/Hardware-Arduino%20%7C%2010--Ch%20Solenoid%20Valves-00979D?style=flat-square&logo=arduino&logoColor=white)](#open-electronic-pneumatic--soft-actuator-design)
 
 > Electronic and pneumatic open-hardware architecture of a **pneumatic soft robotic glove** for post-stroke hand rehabilitation, engineered from reverse-engineering commercial closed systems to enable independent finger actuation, silicone soft-actuator fabrication, and future **EEG-based Brain–Computer Interface (BCI)** integration.
 
@@ -15,7 +15,7 @@
 
 ## Clinical Motivation
 
-Up to **80% of stroke survivors** experience upper-limb and hand motor impairment. Effective recovery requires repetitive, active, intention-driven therapy to stimulate **neuroplasticity** — yet commercial rehabilitation gloves are typically **closed black-box systems** lacking independent per-finger actuation, sensor access, or BCI integration.
+The project investigates a soft robotic glove architecture for post-stroke hand rehabilitation. Its engineering motivation is independent finger actuation, access to sensor and actuator interfaces, and the ability to explore closed-loop control and future EEG-based BCI integration on an open platform. The documented work focuses on electronic and pneumatic design, actuator fabrication and initial bench testing.
 
 ---
 
@@ -62,6 +62,12 @@ Up to **80% of stroke survivors** experience upper-limb and hand motor impairmen
 - Co-authored the **JOPICF 2026 research poster (#1788455)** and pitch presentation at UTEC.
 
 ---
+
+## Prototype Status
+
+The documented milestone is the initial bench validation of a soft finger actuator and the open electronic/pneumatic architecture. The 10-channel design and future EEG-BCI integration describe the architecture and research roadmap. Five-finger integrated performance and clinical effectiveness require further validation.
+
+The repository includes circuit and actuator-design figures, presentation material and recognition. Full experimental reproduction requires the original controller firmware, editable schematics and actuator CAD, plus the bench test protocol and data.
 
 ## Research Deliverables & Recognition
 
